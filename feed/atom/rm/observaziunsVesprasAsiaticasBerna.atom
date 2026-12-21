@@ -2,13 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="rm">
   <id>https://raw.githubusercontent.com/tomasriveral/ReSSPublica/refs/heads/main/feed/atom/rm/observaziunsVesprasAsiaticasBerna</id>
   <title>Observaziuns da vespras asiaticas a Berna</title>
-  <updated>2026-12-07T18:13:14.699730+01:00</updated>
+  <updated>2026-12-21T14:07:26.772691+01:00</updated>
   <author>
     <name>ReSSPublica</name>
   </author>
   <link href="https://raw.githubusercontent.com/tomasriveral/ReSSPublica/refs/heads/main/feed/atom/rm/observaziunsVesprasAsiaticasBerna.atom" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Feed RSS da las observaziuns da vespras asiaticas a Berna</subtitle>
+  <entry>
+    <id>asian-hornets-bern-2026-12-14-2026-12-20</id>
+    <title>Observaziuns da vespras asiaticas a Berna 2026-12-14-2026-12-20</title>
+    <updated>2026-12-20T00:00:00+01:00</updated>
+    <content type="html">&lt;img src="https://resspublica.tomasrivera.ch/images/bernAsianHornets-rm-2026-12-14-2026-12-20.png" alt="Observaziuns da vespras asiaticas a Berna 2026-12-14-2026-12-20"&gt;2 Observaziuns</content>
+    <published>2026-12-20T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>asian-hornets-bern-2026-12-07-2026-12-13</id>
+    <title>Observaziuns da vespras asiaticas a Berna 2026-12-07-2026-12-13</title>
+    <updated>2026-12-13T00:00:00+01:00</updated>
+    <content type="html">&lt;img src="https://resspublica.tomasrivera.ch/images/bernAsianHornets-rm-2026-12-07-2026-12-13.png" alt="Observaziuns da vespras asiaticas a Berna 2026-12-07-2026-12-13"&gt;3 Observaziuns</content>
+    <published>2026-12-13T00:00:00+01:00</published>
+  </entry>
   <entry>
     <id>asian-hornets-bern-2026-11-30-2026-12-06</id>
     <title>Observaziuns da vespras asiaticas a Berna 2026-11-30-2026-12-06</title>
